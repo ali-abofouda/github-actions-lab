@@ -12,5 +12,5 @@ jobs:
 
     steps:
       - name: print a welcome message
-        run: echo "welcome to our first github workflow
+        run: echo "welcome to our first github workflow"
       
