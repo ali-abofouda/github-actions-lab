@@ -1,4 +1,4 @@
-name: First Workflow
+name: Seconed Workflow
 
 on: 
   push:
@@ -13,4 +13,8 @@ jobs:
     steps:
       - name: print a welcome message
         run: echo "welcome to our first github workflow"
-      
+      - name: checkout repository
+        uses: actions/checkout@v6.1.0
+        
+      - name: List repositry files
+        run: ls -la
