@@ -1,0 +1,18 @@
+# Conceptual example: CI pipeline triggered on code push
+# Illustrates Continuous Integration (running isolated checks on push)
+name: CI Verification Concept
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  verify-integration:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository code
+        uses: actions/checkout@v4
+
+      - name: Run isolated CI verification
+        run: echo "Running isolated CI tests after code push"

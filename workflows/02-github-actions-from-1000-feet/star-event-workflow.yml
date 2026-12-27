@@ -1,0 +1,17 @@
+# Demonstrates core GitHub Actions anatomy: on, jobs, runs-on, steps, uses, and run
+name: Star Event Workflow
+
+on:
+  watch:
+
+jobs:
+  log-star-event:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Log star event
+        run: |
+          echo "Repository watch/star event triggered"
+          cat "$GITHUB_EVENT_PATH"

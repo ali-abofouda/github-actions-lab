@@ -1,0 +1,32 @@
+# GitHub Actions & CI/CD Lab
+
+معمل عملي وهندسي موحد لدراسة وتطبيق أتمتة التكامل والنشر المستمر (**`CI/CD`**) باستخدام **`GitHub Actions`** لرفع جودة المشاريع الهندسية وأنظمة الذكاء الاصطناعي (`Linting`, `Pytest`, `Docker Build & Push`, `Automated Deployment`).
+
+* لوحة المزامنة المركزية: [SYNC.md](file:///D:/Code/ai-ml/SYNC.md)
+* دليل تشغيل الوكيل: [AGENTS.md](./AGENTS.md)
+
+---
+
+## هيكل المعمل (`Lab Architecture`)
+
+```text
+github-actions-lab/
+├── README.md          # خارطة الدراسة المرتبة
+├── AGENTS.md          # قواعد التشغيل والتوثيق والتطبيق للوكيل
+├── .gitignore         # قواعد تجاهل الأسرار وملفات التدريب المحلية (practice/)
+├── docs/              # الشرح المعماري بالعربية لكل درس
+├── workflows/         # أمثلة ملفات YAML النظيفة والعملية
+└── practice/          # مساحة التدريب اليدوي المحلية (غير مرفوعة على GitHub)
+```
+
+---
+
+## خارطة الدراسة
+
+| # | الموضوع | التوثيق (`docs/`) | التطبيق (`workflows/`) | الحالة |
+| :---: | :--- | :--- | :--- | :---: |
+| **01** | لماذا يتجاوز `GitHub Actions` مجرد `CI/CD`؟ | [01-beyond-cicd](./docs/01-beyond-cicd/README.md) | [01-beyond-cicd](./workflows/01-beyond-cicd/) | مكتمل |
+| **02** | نظرة شاملة على بنية `GitHub Actions` | [02-github-actions-from-1000-feet](./docs/02-github-actions-from-1000-feet/README.md) | [02-github-actions-from-1000-feet](./workflows/02-github-actions-from-1000-feet/) | مكتمل |
+| **03** | نموذج التسعير في `GitHub` و`Actions` | [03-github-pricing-model](./docs/03-github-pricing-model/README.md) | [03-github-pricing-model](./workflows/03-github-pricing-model/) | مكتمل |
+| **04** | بناء أول `GitHub Actions Workflow` | [04-first-workflow](./docs/04-first-workflow/README.md) | [04-first-workflow](./workflows/04-first-workflow/) | مكتمل |
+| **05** | *(بانتظار الـ Transcript التالي)* | قادم | قادم | قيد الانتظار |

@@ -1,0 +1,15 @@
+# Conceptual example: GitHub platform automation beyond CI/CD
+# Illustrates automating repository collaboration (Issues) using GitHub Actions
+name: Issue Triage Automation Concept
+
+on:
+  issues:
+    types:
+      - opened
+
+jobs:
+  acknowledge-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Log new issue event
+        run: echo "A new issue was opened and can be triaged automatically"

@@ -1,0 +1,27 @@
+# Cost-aware workflow pattern for private repositories:
+# 1. Restrict triggers to main branch to avoid wasting free minutes
+# 2. Default to ubuntu-latest (lowest cost Linux runner)
+name: Cost Aware Runner Selection
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  run-on-linux-hosted:
+    # Lowest per-minute cost among GitHub-hosted runners
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Run lightweight checks
+        run: echo "Running on lowest-cost GitHub-hosted Linux runner"
+
+  # Alternative pattern for heavy workloads without GitHub minute billing:
+  # run-on-self-hosted:
+  #   runs-on: self-hosted
+  #   steps:
+  #     - name: Run heavy workload
+  #       run: echo "Running on self-hosted infrastructure"
