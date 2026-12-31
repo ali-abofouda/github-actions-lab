@@ -1,0 +1,61 @@
+# YAML basics reference covering scalars, quoting, multi-line strings, and collections
+
+# 1. Scalar data types
+name: Ahmed
+age: 30
+salary: 5350.50
+is_active: true
+employment_date: 2025-02-01T10:30:00Z
+
+# 2. Quoting strings: padding zeros, special characters, single vs double quotes
+serial_number: "0000025"
+double_quoted_newline: "Hello\nWorld"
+double_quoted_path: "C:\\users\\admin"
+double_quoted_apostrophe: "It's YAML"
+
+single_quoted_literal: 'Hello\nWorld'
+single_quoted_path: 'C:\users\admin'
+single_quoted_apostrophe: 'It''s YAML'
+
+# 3. Multi-line strings
+literal_block_message: |
+  Multi-line string
+  Line break preserved
+  Keep formatting
+
+folded_block_message: >
+  This folded block joins
+  adjacent lines into one.
+
+  A blank line forces a real line break.
+
+# 4. Collections: Map of nested properties
+employee_profile:
+  name: Ahmed Salah
+  age: 35
+  contact:
+    email: ahmed@example.com
+
+# 5. Collections: List of scalars
+team_members:
+  - Ahmed
+  - Sara
+  - Khaled
+
+# 6. Collections: List of maps (common pattern in GitHub Actions steps)
+employees:
+  - name: Ahmed Salah
+    age: 35
+  - name: Sara Mohamed
+    age: 29
+
+# 7. Collections: Map of lists
+servers:
+  production:
+    - host: prod1.example.com
+      ip: 192.168.1.10
+    - host: prod2.example.com
+      ip: 192.168.1.11
+  staging:
+    - host: stage1.example.com
+      ip: 192.168.2.10

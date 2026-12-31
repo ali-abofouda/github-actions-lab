@@ -29,4 +29,6 @@ github-actions-lab/
 | **02** | نظرة شاملة على بنية `GitHub Actions` | [02-github-actions-from-1000-feet](./docs/02-github-actions-from-1000-feet/README.md) | [02-github-actions-from-1000-feet](./workflows/02-github-actions-from-1000-feet/) | مكتمل |
 | **03** | نموذج التسعير في `GitHub` و`Actions` | [03-github-pricing-model](./docs/03-github-pricing-model/README.md) | [03-github-pricing-model](./workflows/03-github-pricing-model/) | مكتمل |
 | **04** | بناء أول `GitHub Actions Workflow` | [04-first-workflow](./docs/04-first-workflow/README.md) | [04-first-workflow](./workflows/04-first-workflow/) | مكتمل |
-| **05** | *(بانتظار الـ Transcript التالي)* | قادم | قادم | قيد الانتظار |
+| **05** | أساسيات `YAML` لـ `GitHub Actions` | [05-yaml-basics](./docs/05-yaml-basics/README.md) | [05-yaml-basics](./workflows/05-yaml-basics/) | مكتمل |
+| **06** | المحفزات المعتمدة على الأحداث (`Webhook Triggers`) | [06-webhook-triggers](./docs/06-webhook-triggers/README.md) | [06-webhook-triggers](./workflows/06-webhook-triggers/) | مكتمل |
+| **07** | *(بانتظار الـ Transcript التالي)* | قادم | قادم | قيد الانتظار |
