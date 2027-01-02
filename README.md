@@ -31,4 +31,6 @@ github-actions-lab/
 | **04** | بناء أول `GitHub Actions Workflow` | [04-first-workflow](./docs/04-first-workflow/README.md) | [04-first-workflow](./workflows/04-first-workflow/) | مكتمل |
 | **05** | أساسيات `YAML` لـ `GitHub Actions` | [05-yaml-basics](./docs/05-yaml-basics/README.md) | [05-yaml-basics](./workflows/05-yaml-basics/) | مكتمل |
 | **06** | المحفزات المعتمدة على الأحداث (`Webhook Triggers`) | [06-webhook-triggers](./docs/06-webhook-triggers/README.md) | [06-webhook-triggers](./workflows/06-webhook-triggers/) | مكتمل |
-| **07** | *(بانتظار الـ Transcript التالي)* | قادم | قادم | قيد الانتظار |
+| **07** | المحفزات المجدولة (`Scheduled Triggers` و`Cron`) | [07-scheduled-triggers](./docs/07-scheduled-triggers/README.md) | [07-scheduled-triggers](./workflows/07-scheduled-triggers/) | مكتمل |
+| **08** | المحفزات اليدوية (`Manual Triggers`) | [08-manual-triggers](./docs/08-manual-triggers/README.md) | [08-manual-triggers](./workflows/08-manual-triggers/) | مكتمل |
+| **09** | *(بانتظار الـ Transcript التالي)* | قادم | قادم | قيد الانتظار |

@@ -1,0 +1,14 @@
+# External API-only trigger via POST /repos/{owner}/{repo}/dispatches
+name: Incident Handler (Repository Dispatch)
+
+on:
+  repository_dispatch:
+    types:
+      - incident_report
+
+jobs:
+  handle-incident:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print incident details
+        run: echo "Incident reported via repository_dispatch"
